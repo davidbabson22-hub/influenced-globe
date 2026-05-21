@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Influence 'd Globe | Cinema & Media Production House</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">INFLUENCE 'D GLOBE</div>
+        <nav>
+            <a href="#production-capabilities">Capabilities</a>
+            <a href="#showcase">Our Work</a>
+            <a href="#gear-studio">Behind Scenes</a>
+            <a href="#contact">Book Event</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="video-overlay"></div>
+        <img class="hero-fallback" src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?q=80&w=1200" alt="Production Set">
+        <div class="hero-content">
+            <h1>We Bring Visions To The Screen.</h1>
+            <p>From Concept Development to Final Cinematic Edit.</p>
+            <a href="#contact" style="text-decoration: none;"><button>Start a Project Brief</button></a>
+        </div>
+    </section>
+
+    <section id="production-capabilities" class="scroll-animate">
+        <h2>Production Capabilities</h2>
+        <p class="subtitle">End-to-end visual execution for brands, creators, and cinema.</p>
+        
+        <div class="capabilities-grid">
+            <div class="cap-card">
+                <span class="cap-badge">Cinema</span>
+                <h3>Movie Production</h3>
+                <p>Script-to-screen feature films, short stories, and documentaries using cinematic pacing, lighting, and narrative structures.</p>
+            </div>
+            <div class="cap-card">
+                <span class="cap-badge">Live</span>
+                <h3>Live Recordings</h3>
+                <p>Multi-camera switching, crisp spatial audio capture, and seamless event broadcast coverage for concerts and festivals.</p>
+            </div>
+            <div class="cap-card">
+                <span class="cap-badge">Social</span>
+                <h3>Social Media Reels</h3>
+                <p>High-retention, fast-paced vertical content engineered for TikTok, Instagram Reels, and YouTube Shorts.</p>
+            </div>
+            <div class="cap-card">
+                <span class="cap-badge">Post</span>
+                <h3>Advanced Video Editing</h3>
+                <p>Professional color grading, audio engineering, visual effects, and pacing adjustment to polish raw footage.</p>
+            </div>
+            <div class="cap-card">
+                <span class="cap-badge">Commercial</span>
+                <h3>Advert Videos</h3>
+                <p>High-converting promotional videos and commercial campaigns tailored to highlight brand value propositions.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="showcase" class="scroll-animate">
+        <h2>Project Showcases</h2>
+        <p class="subtitle">Select a category to view our verified production outcomes.</p>
+        
+        <div class="filter-tabs">
+            <button class="filter-btn active" data-filter="all">All Projects</button>
+            <button class="filter-btn" data-filter="cinema">Cinema/Adverts</button>
+            <button class="filter-btn" data-filter="live">Live/Events</button>
+            <button class="filter-btn" data-filter="reels">Reels/Shorts</button>
+        </div>
+
+        <div class="portfolio-grid">
+            <div class="portfolio-item" data-category="cinema">
+                <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?q=80&w=500" alt="Movie Set">
+                <div class="item-details">
+                    <span>Movie Production / Advert</span>
+                    <h4>Commercial Brand Film</h4>
+                </div>
+            </div>
+            <div class="portfolio-item" data-category="live">
+                <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?q=80&w=500" alt="Live Event Camera">
+                <div class="item-details">
+                    <span>Live Recording</span>
+                    <h4>Concert Multi-Cam Coverage</h4>
+                </div>
+            </div>
+            <div class="portfolio-item" data-category="reels">
+                <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?q=80&w=500" alt="Editing Suite">
+                <div class="item-details">
+                    <span>Social Media</span>
+                    <h4>Viral Product Launch Reel</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gear-studio" class="scroll-animate">
+        <div class="gear-content">
+            <h2>The Gear & Mastery Behind the Magic</h2>
+            <p>We combine high-end technology with artistic skill. Our workflow utilizes modern cinema cameras, professional sound arrays, and industry-standard post-production suites to ensure pristine visual delivery.</p>
+            <ul class="gear-list">
+                <li>⚡ 4K Cinema Camera Packages</li>
+                <li>⚡ Professional Multi-channel Field Audio Recording</li>
+                <li>⚡ Advanced Studio Lighting & Stabilization Kits</li>
+                <li>⚡ Industry Standard Color Grading & Editing Suites</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="contact" class="scroll-animate">
+        <h2>Launch Your Production</h2>
+        <p class="subtitle">Tell us about your timeline, platform requirements, and vision.</p>
+        
+        <form id="booking-form">
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="name">Company / Client Name</label>
+                    <input type="text" id="name" required placeholder="Your Name">
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" required placeholder="name@company.com">
+                </div>
+            </div>
+            <div class="form-group">
+                <label for="project-type">Primary Project Focus</label>
+                <select id="project-type">
+                    <option value="Movie Production">Cinematic Movie Production</option>
+                    <option value="Live Recording">Live Event Multicam Recording</option>
+                    <option value="Social Media Reels">Social Media Vertical Reels</option>
+                    <option value="Video Editing">Professional Post-Production / Editing Only</option>
+                    <option value="Advert Video">Commercial Advert / Promo Video</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="details">Project Brief & Requirements</label>
+                <textarea id="details" rows="4" placeholder="Describe the project goal, video duration, and expected shoot dates..." required></textarea>
+            </div>
+            <button type="submit" class="submit-btn">Submit Production Request</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Influence 'd Globe Media Production. All Rights Reserved.</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
